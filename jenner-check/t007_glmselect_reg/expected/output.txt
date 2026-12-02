@@ -1,0 +1,83 @@
+                                                   The Jenner System             03:44 Wednesday, December 2, 2026     1
+
+
+                                                   Model Information          
+
+                                         Data Set            WORK.BANKCHURNERS
+                                         Dependent Variable  Dependent_count  
+                                         Selection Method    None             
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                                Class Level Information                                    
+
+            Class           Levels  Values                                                                 
+            ------------  --------  -----------------------------------------------------------------------
+            Customer_Age        24  32 35 37 40 41 42 44 45 47 48 49 51 53 54 55 56 57 58 59 61 62 63 65 66
+
+                                                       Dimensions          
+
+                                             Number of Effects            2
+                                             Number of Parameters        25
+
+                                                  Analysis of Variance                           
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                  23        61.85833      2.68949      2.70    0.0223
+                       Error                  16        15.91667      0.99479                    
+                       Corrected Total        39        77.77500                                 
+
+                                               Root MSE          0.99739
+                                               Dependent Mean    2.42500
+                                               R-Square           0.7953
+                                               Adj R-Sq           0.5012
+                                               AIC              53.13949
+                                               AICC            145.99664
+                                               SBC              51.67260
+
+                                                  Parameter Estimates                            
+
+                      Parameter              DF      Estimate  Standard Error   t Value  Pr > |t|
+                      ---------------  --------  ------------  --------------  --------  --------
+                      Intercept               1  -1.58014E-15        0.997392     -0.00    1.0000
+                      Customer_Age 32         1  -4.55368E-15        1.410526     -0.00    1.0000
+                      Customer_Age 35         1      3.000000        1.410526      2.13    0.0493
+                      Customer_Age 37         1      3.000000        1.410526      2.13    0.0493
+                      Customer_Age 40         1      3.500000        1.221551      2.87    0.0112
+                      Customer_Age 41         1      3.250000        1.115119      2.91    0.0101
+                      Customer_Age 42         1      4.500000        1.221551      3.68    0.0020
+                      Customer_Age 44         1      3.000000        1.151690      2.60    0.0192
+                      Customer_Age 45         1      2.500000        1.221551      2.05    0.0575
+                      Customer_Age 47         1      3.000000        1.151690      2.60    0.0192
+                      Customer_Age 48         1      3.000000        1.221551      2.46    0.0259
+                      Customer_Age 49         1      5.000000        1.410526      3.54    0.0027
+                      Customer_Age 51         1      3.500000        1.221551      2.87    0.0112
+                      Customer_Age 53         1      2.333333        1.151690      2.03    0.0598
+                      Customer_Age 54         1      2.000000        1.410526      1.42    0.1754
+                      Customer_Age 55         1      2.000000        1.221551      1.64    0.1211
+                      Customer_Age 56         1      1.000000        1.410526      0.71    0.4886
+                      Customer_Age 57         1      1.500000        1.221551      1.23    0.2372
+                      Customer_Age 58         1  2.997945E-16        1.410526      0.00    1.0000
+                      Customer_Age 59         1      1.000000        1.410526      0.71    0.4886
+                      Customer_Age 61         1      1.000000        1.410526      0.71    0.4886
+                      Customer_Age 62         1  1.922963E-16        1.410526      0.00    1.0000
+                      Customer_Age 63         1      1.000000        1.410526      0.71    0.4886
+                      Customer_Age 65         1      1.000000        1.410526      0.71    0.4886
+                      Customer_Age 66         0             0               .         .         .
+
+
+Output Design Matrix Dataset: WORK.REG_DESIGN
+
+
+                                                   The Jenner System             03:44 Wednesday, December 2, 2026     2
+
+                                                     Model: MODEL1                                                      
+                                          Dependent Variable: dependent_count                                           
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                         
+NOTE: Model is not full rank. Least-squares solutions for the parameters are not unique. Some statistics will be misleading. A reported DF of 0 or B means that the estimate is biased.                                                                                                                                                                                                                                                                  
+NOTE: The following parameters have been set to 0, since the variables are a linear combination of other variables as shown.                                                                                                                                                                                                                                                                                                                             
+customer_age_66 = Intercept - customer_age_32 - customer_age_35 - customer_age_37 - customer_age_40 - customer_age_41 - customer_age_42 - customer_age_44 - customer_age_45 - customer_age_47 - customer_age_48 - customer_age_49 - customer_age_51 - customer_age_53 - customer_age_54 - customer_age_55 - customer_age_56 - customer_age_57 - customer_age_58 - customer_age_59 - customer_age_61 - customer_age_62 - customer_age_63 - customer_age_65
+

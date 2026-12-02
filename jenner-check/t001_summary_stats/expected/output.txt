@@ -1,0 +1,87 @@
+                                                   The Jenner System             03:44 Wednesday, December 2, 2026     1
+
+
+
+                                       Education_     Marital_    Income_            Card_                   Customer_
+ Obs    Attrition_Flag       Gender    Level           Status     Category          Category    CLIENTNUM       Age
+
+  1     Existing Customer      M       High School    Married     $60K - $80K         Blue      768805383        45
+  2     Existing Customer      F       Graduate       Single      Less than $40K      Blue      818770008        49
+  3     Existing Customer      M       Graduate       Married     $80K - $120K        Blue      713982108        51
+  4     Existing Customer      F       High School    Unknown     Less than $40K      Blue      769911858        40
+  5     Existing Customer      M       Uneducated     Married     $60K - $80K         Blue      709106358        40
+
+                                                                                                      Avg_    Total_
+                      Months_        Total_        Months_     Contacts_                 Total_      Open_     Amt_
+        Dependent_      on_      Relationship_    Inactive_      Count_     Credit_    Revolving_     To_      Chng_
+ Obs       count        book         Count          12_mon       12_mon      Limit         Bal        Buy      Q4_Q1
+
+  1          3           39            5              1            3         12691         777       11914     1.335
+  2          5           44            6              1            2          8256         864        7392     1.541
+  3          3           36            4              1            0          3418           0        3418     2.594
+  4          4           34            3              4            1          3313        2517         796     1.405
+  5          3           21            5              1            0          4716           0        4716     2.175
+
+                            Total_
+        Total_    Total_      Ct_         Avg_
+        Trans_    Trans_     Chng_    Utilization_
+ Obs      Amt       Ct       Q4_Q1        Ratio
+
+  1      1144       42       1.625        0.061
+  2      1291       33       3.714        0.105
+  3      1887       20       2.333        0.000
+  4      1171       20       2.333        0.760
+  5       816       28       2.500        0.000
+
+
+                                                   The Jenner System             03:44 Wednesday, December 2, 2026     2
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        WORK.BANKCHURNERS      Observations          40
+                          Member Type          DATA                   Variables             21
+                          Engine               PARQUET                Indexes               0
+                          Created              12/02/2026 03:44:16    Deleted Observations  0
+                          Last Modified        12/02/2026 03:44:16    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                               Engine/Host Dependent Information
+
+Filename           /tmp/work/r_da85257382784a64ab96d9a544b8bcc9/work/1215b48c-70b6-4c31-88c6-041724676b44/bankchurners.parquet
+Release Created    1.5.132
+Host Created       LINUX
+Inode Number       10494351
+Access Permission  rw-r--r--
+File Size (bytes)  17556
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                      #    Variable                    Type    Len
+
+                                      1    Attrition_Flag              Char     20
+                                     16    Avg_Open_To_Buy             Num       8
+                                     21    Avg_Utilization_Ratio       Num       8
+                                      6    Card_Category               Char      8
+                                      7    CLIENTNUM                   Num       8
+                                     13    Contacts_Count_12_mon       Num       8
+                                     14    Credit_Limit                Num       8
+                                      8    Customer_Age                Num       8
+                                      9    Dependent_count             Num       8
+                                      3    Education_Level             Char     14
+                                      2    Gender                      Char      1
+                                      5    Income_Category             Char     16
+                                      4    Marital_Status              Char     10
+                                     12    Months_Inactive_12_mon      Num       8
+                                     10    Months_on_book              Num       8
+                                     17    Total_Amt_Chng_Q4_Q1        Num       8
+                                     20    Total_Ct_Chng_Q4_Q1         Num       8
+                                     11    Total_Relationship_Count    Num       8
+                                     15    Total_Revolving_Bal         Num       8
+                                     18    Total_Trans_Amt             Num       8
+                                     19    Total_Trans_Ct              Num       8
+
