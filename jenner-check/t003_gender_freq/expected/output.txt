@@ -1,0 +1,9 @@
+                                                   The Jenner System             03:44 Wednesday, December 2, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                                 Cumulative    Cumulative
+                              Gender    Frequency     Percent     Frequency      Percent
+                              -----------------------------------------------------------
+                              F               14       35.00            14        35.00
+                              M               26       65.00            40       100.00

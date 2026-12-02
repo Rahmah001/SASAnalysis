@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-02T03:44:21.717843Z",
+  "_captured_run_id": "r_0346d78d8b874ea2adc7efa5d12bc96d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Option OBS changed to 100.",
+    "NOTE: DATA WORK.BANKCHURNERS",
+    "NOTE: Processing inline DATALINES (40 lines)"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

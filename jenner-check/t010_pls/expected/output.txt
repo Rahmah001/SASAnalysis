@@ -1,0 +1,32 @@
+                                                   The Jenner System             03:44 Wednesday, December 2, 2026     1
+
+
+Method: PLS
+Number of Observations Read: 40
+Number of Observations Used: 40
+
+Response Variable(s): Dependent_count
+Predictor Variable(s): Customer_Age
+
+
+Number of Extracted Factors: 1
+
+Percent Variation Accounted for by Partial Least Squares Factors
+
+  Number of          Model Effects       Dependent Variables
+  Extracted Factors  Current     Total   Current     Total
+                  1  100.0000  100.0000  30.6826   30.6826
+
+R-Square: 0.3068
+  R-Square for Dependent_count: 0.3068
+
+Predicted Dependent_count Summary:
+  N = 40
+  Mean = 2.4250
+  Min = 0.8843
+  Max = 4.0070
+
+Variable Importance for Projection (VIP)
+
+  Customer_Age = 1.0000
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_reg_age_dependents",
+  "source_file": "Assessment3.sas",
+  "source_blob_sha": "60f0f69476052cede91a45174df1e522188a259d",
+  "source_commit": "30673c57c73cd24e096ee5572078d7e7b5510a2f",
+  "notes": "Analysis statements taken from Assessment3.sas unchanged; the PROC IMPORT of the local BankChurners.csv is replaced by a 40-row inline datalines sample so the script is self-contained."
+}

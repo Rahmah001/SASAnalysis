@@ -1,0 +1,45 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data work.bankchurners;
+5            infile datalines dsd truncover;
+6            length Attrition_Flag $20 Gender $1 Education_Level $14 Marital_Status $10 Income_Category $16 Card_Category $8;
+7            input CLIENTNUM Attrition_Flag Customer_Age Gender Dependent_count Education_Level Marital_Status Income_Category Card_Category Months_on_book Total_Relationship_Count Months_Inactive_12_mon Contacts_Count_12_mon Credit_Limit Total_Revolving_Bal Avg_Open_To_Buy Total_Amt_Chng_Q4_Q1 Total_Trans_Amt Total_Trans_Ct Total_Ct_Chng_Q4_Q1 Avg_Utilization_Ratio;
+8          datalines;
+49         ;
+50         run;
+NOTE: DATA WORK.BANKCHURNERS
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: The data set WORK.BANKCHURNERS has 40 observations and 21 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+51
+52         /* Compute the correlation matrix */
+53         proc corr data=work.bankchurners out=corr_matrix noprint;
+54         var _numeric_;
+55         run;
+NOTE: PROC CORR data=WORK.BANKCHURNERS
+
+NOTE: Output dataset written to: WORK.CORR_MATRIX
+56
+57         proc sort data=WORK.CORR_MATRIX;
+58         by _NAME_;
+59         run;
+NOTE: PROC SORT data=WORK.CORR_MATRIX
+
+NOTE: There were 18 observations read from the data set WORK.CORR_MATRIX.
+NOTE: The data set WORK.CORR_MATRIX has 18 observations and 17 variables.
+NOTE: PROC SORT statement used.
+60
+61         /* Transpose the correlation matrix for plotting */
+62         proc transpose data=WORK.corr_matrix out=corr_matrix_transposed;
+63         by _name_;
+64         run;
+NOTE: PROC TRANSPOSE data=WORK.CORR_MATRIX
+
+NOTE: The data set WORK.CORR_MATRIX_TRANSPOSED has 240 observations and 4 variables.
+65

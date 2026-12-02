@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_gender_freq",
+  "source_file": "Assessment1.sas",
+  "source_blob_sha": "3fd03c8e6269133ba27251dd9bf863dc7a4285a1",
+  "source_commit": "30673c57c73cd24e096ee5572078d7e7b5510a2f",
+  "notes": "Analysis statements taken from Assessment1.sas unchanged; the PROC IMPORT of the local BankChurners.csv is replaced by a 40-row inline datalines sample so the script is self-contained."
+}

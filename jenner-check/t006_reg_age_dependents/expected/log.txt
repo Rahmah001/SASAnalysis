@@ -1,0 +1,30 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data work.bankchurners;
+5            infile datalines dsd truncover;
+6            length Attrition_Flag $20 Gender $1 Education_Level $14 Marital_Status $10 Income_Category $16 Card_Category $8;
+7            input CLIENTNUM Attrition_Flag Customer_Age Gender Dependent_count Education_Level Marital_Status Income_Category Card_Category Months_on_book Total_Relationship_Count Months_Inactive_12_mon Contacts_Count_12_mon Credit_Limit Total_Revolving_Bal Avg_Open_To_Buy Total_Amt_Chng_Q4_Q1 Total_Trans_Amt Total_Trans_Ct Total_Ct_Chng_Q4_Q1 Avg_Utilization_Ratio;
+8          datalines;
+49         ;
+50         run;
+NOTE: DATA WORK.BANKCHURNERS
+
+NOTE: Processing inline DATALINES (40 lines)
+
+NOTE: The data set WORK.BANKCHURNERS has 40 observations and 21 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+51
+52         proc reg data=WORK.BANKCHURNERS;
+53             model Dependent_Count=customer_age;
+54         run;
+55
+NOTE: PROC REG data=WORK.BANKCHURNERS
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: ./ods_output/reg_diagnostics.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals.svg
+NOTE: ODS plot written: ./ods_output/reg_fitplot.svg

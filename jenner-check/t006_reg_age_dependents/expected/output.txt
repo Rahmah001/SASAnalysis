@@ -1,0 +1,29 @@
+                                                   The Jenner System             03:44 Wednesday, December 2, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                          Dependent Variable: Dependent_count                                           
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                                 Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares    Square   F Value    Pr > F
+                           ---------------  --------  --------  --------  --------  --------
+                           Model                   1  23.86342  23.86342     16.82    0.0002
+                           Error                  38  53.91158   1.41873                    
+                           Corrected Total        39  77.77500                              
+
+                               Root MSE             1.19110    R-Square            0.3068
+                               Dependent Mean       2.42500    Adj R-Sq            0.2886
+                               Coeff Var           49.11764
+
+                                                  Parameter Estimates                         
+
+                          Variable            DF  Estimate  Standard Error   t Value  Pr > |t|
+                          ------------  --------  --------  --------------  --------  --------
+                          Intercept            1   6.94603         1.11832      6.21    <.0001
+                          Customer_Age         1  -0.09184         0.02239     -4.10    0.0002
+
